@@ -1,0 +1,7 @@
+{
+  "name": "Nebula Hands - Interactive 3D Particles",
+  "description": "A high-performance 3D particle system controlled by real-time hand gestures using Gemini Vision and Three.js.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
